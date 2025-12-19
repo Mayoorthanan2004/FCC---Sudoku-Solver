@@ -33,7 +33,7 @@ app.use(function (req, res, next) {
 });
 
 //Start our server and tests!
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 3001;
 app.listen(PORT, "0.0.0.0", function () {
   console.log("Listening on port " + PORT);
   // process.env.NODE_ENV='test'
